@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Lume Cafeteria | Jaraguá do Sul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rosarivo:ital@0;1&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#1b120d;--noite2:#2a1b13;--latao:#e0a553;--cereja:#a3243b;--creme:#f5e9d6;--cacau:#3a2418}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{font-family:Outfit,sans-serif;background:var(--creme);color:var(--cacau);font-size:17px;line-height:1.6;padding-bottom:0}
+h1,h2,h3{font-family:Rosarivo,serif;font-weight:400;line-height:1.08}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:84px 0}
+.dk{background:var(--noite);color:var(--creme)}
+.dk .k{color:var(--latao)}
+.k{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cereja);font-weight:600;margin-bottom:16px;display:block}
+h2{font-size:clamp(34px,6vw,58px);margin-bottom:24px}
+.btn{display:inline-block;background:var(--latao);color:var(--noite);padding:16px 28px;font-weight:600;text-decoration:none;border-radius:4px}
+.btn.c{background:var(--cereja);color:#fff}
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .pic img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.hero .tx{padding:44px 20px 64px}
+.hero h1{font-size:clamp(46px,13vw,96px);margin-bottom:20px}
+.hero h1 em{color:var(--latao)}
+.hero p{max-width:30em;margin-bottom:28px;opacity:.9}
+.nota{margin-top:26px;font-size:15px;opacity:.8}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:92vh}.hero .pic img{height:100%;aspect-ratio:auto}.hero .tx{padding:80px 6vw;align-self:center;order:-1}}
+.fr{text-align:center;padding:100px 0}
+.fr p{font-family:Rosarivo,serif;font-size:clamp(28px,5.4vw,52px);line-height:1.25;max-width:20em;margin:auto}
+.vt{display:grid;gap:56px;grid-template-columns:minmax(0,1fr)}
+.it{display:grid;gap:0;grid-template-columns:minmax(0,1fr);background:#fff8ea;border-radius:6px;overflow:hidden}
+.it .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.it .tx{padding:28px 24px 34px}
+.n{font-family:Rosarivo,serif;font-size:40px;color:var(--cereja);display:block}
+.it h3{font-size:32px;margin:6px 0 12px}
+.it p{margin-bottom:20px}
+.lk{color:var(--cereja);font-weight:600;text-decoration:none;border-bottom:2px solid var(--cereja)}
+@media(min-width:800px){.vt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.oc{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.oc div{border-top:1px solid rgba(245,233,214,.3);padding:24px 0 8px}
+.oc h3{font-size:30px;color:var(--latao);margin-bottom:8px}
+@media(min-width:800px){.oc{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}}
+.lj{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+.lj img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.lj .duo{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:800px){.lj{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.lj .duo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gl{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gl img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.15;border-radius:4px}
+.gl div:first-child{grid-column:1/-1}.gl div:first-child img{aspect-ratio:16/9}
+@media(min-width:800px){.gl{grid-template-columns:repeat(3,minmax(0,1fr))}.gl div:first-child{grid-column:span 2}}
+.rv{border-left:3px solid var(--latao);padding:6px 0 6px 22px;margin-bottom:40px}
+.rv blockquote{font-family:Rosarivo,serif;font-size:21px;line-height:1.5}
+.rv figcaption{margin-top:14px;font-size:15px;opacity:.85}
+form[data-pedido]{background:#fff8ea;padding:28px 22px;border-radius:6px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-family:Rosarivo,serif;font-size:28px;margin-bottom:12px}
+form label{display:block;padding:12px 14px;border:1.5px solid #d9c6a8;border-radius:4px;margin-bottom:8px;cursor:pointer}
+form label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+form label:has(:focus-visible){outline:3px solid var(--latao);outline-offset:2px}
+form input[type=text]{width:100%;padding:12px;border:1.5px solid #d9c6a8;border-radius:4px;font:inherit;margin:8px 0 14px}
+[data-msg]{background:#efe0c6;padding:14px;border-radius:4px;margin-bottom:18px;font-size:15px}
+details{border-top:1px solid rgba(245,233,214,.3);padding:20px 0}summary{cursor:pointer;font-family:Rosarivo,serif;font-size:24px;color:var(--creme)}details p{margin-top:12px;opacity:.9}
+.hr{list-style:none;padding:0;max-width:520px}.hr li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #d9c6a8}
+.end{margin-bottom:24px}
+footer{background:var(--noite);color:var(--creme);padding:40px 20px 120px;text-align:center;font-size:15px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="hero dk"><div class="pic" data-entra="foto"><div class="pic"><img src="img/choco.jpg" alt="Chocolate quente com chantilly da Lume Cafeteria" width="960" height="1280"></div></div>
+<div class="tx"><span class="k" data-abre="0">Cafeteria · Centro de Jaraguá do Sul</span><h1 data-abre="1">Lume <em>Cafeteria</em></h1><p data-abre="2">Café, sanduíche e doce para a pausa que merece mesa boa e tempo para conversar.</p><div data-abre="3"><a data-btn class="btn" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div><p class="nota" data-abre="4">Nota 4,6 no Google · 107 avaliações</p></div></header>
+<section><div class="w"><span class="k">A vitrine</span><h2>O que pedir hoje</h2><div class="vt"><article class="it" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche na tábua" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Sanduíche na tábua</h3><p>Para o almoço sem pressa ou a pausa do meio da tarde. Pão crocante e salada fresca no prato.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/choco-topo.jpg" alt="Chocolate quente com chantilly" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Chocolate quente com chantilly</h3><p>Para a tarde fria em que só uma taça grande resolve. Cobertura de chocolate e chantilly por cima.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20o%20chocolate%20quente%20com%20chantilly.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/tortinha.jpg" alt="Tortinha de morango" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Tortinha de morango</h3><p>Para fechar o café com algo doce. Morangos frescos sobre creme e calda de frutas vermelhas.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20a%20tortinha%20de%20morango.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Cappuccino</h3><p>Para começar a manhã ou encontrar a amiga. Servido na xícara rosa, com espuma cremosa.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/vermelha.jpg" alt="Bebida vermelha" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Bebida vermelha</h3><p>Para quem quer fugir do café de sempre. Servida em taça alta, com espuma por cima.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20a%20bebida%20vermelha.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Doce com chantilly" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Doce com chantilly</h3><p>Para dividir na mesa ou pedir só para você. Vem com chantilly e alecrim.</p><a data-btn class="lk" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20o%20doce%20com%20chantilly.%20Pode%20me%20passar%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="dk fr"><div class="w"><p data-palavras>Uma xícara na mão, a conversa em dia e ninguém com pressa de ir embora.</p></div></section>
+<section><div class="w"><span class="k">Quando passar</span><h2>Para cada momento, uma mesa</h2><div class="oc" style="color:var(--cacau)"><div style="border-color:#d9c6a8"><h3 style="color:var(--cereja)">Café da manhã</h3><p>Para começar o sábado em família.</p></div><div style="border-color:#d9c6a8"><h3 style="color:var(--cereja)">Café com as amigas</h3><p>Para a tarde de conversa que rende, com bebida quente e algo doce.</p></div><div style="border-color:#d9c6a8"><h3 style="color:var(--cereja)">Pausa no trabalho</h3><p>Para o almoço leve ou o café que recarrega no meio do dia.</p></div></div></div></section>
+<section class="dk"><div class="w lj"><div class="duo"><img src="img/casa.jpg" alt="Salão da Lume Cafeteria" loading="lazy"><img src="img/fachada.jpg" alt="Fachada da Lume Cafeteria" loading="lazy"></div><div><span class="k">A casa</span><h2>Mesas de madeira e janela para a rua</h2><p class="end">Fica na Rua Estheria Lenzi Friedrich, no Centro de Jaraguá do Sul. É só chegar, escolher a mesa e pedir.</p><a data-btn class="btn" href="https://www.google.com/maps/search/?api=1&query=Lume%20Cafeteria%20Estheria%20Lenzi%20Friedrich%20Centro%20Jaragu%C3%A1%20do%20Sul" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<section><div class="w"><span class="k">Galeria</span><h2>Da mesa da Lume</h2><div class="gl"><div><img src="img/sanduiche.jpg" alt="Sanduíche" loading="lazy"></div><div><img src="img/vermelha.jpg" alt="Bebida vermelha" loading="lazy"></div><div><img src="img/doce.jpg" alt="Doce com chantilly" loading="lazy"></div><div><img src="img/casa.jpg" alt="Salão" loading="lazy"></div><div><img src="img/fachada.jpg" alt="Fachada" loading="lazy"></div></div></div></section>
+<section class="dk"><div class="w"><span class="k">Quem foi</span><h2>Quem deu 5 estrelas</h2><figure class="rv"><blockquote>Comida saborosa, quentinha, cheia de amor pelos atendentes e pela proprietária. Eu amei e vou continuar indo.</blockquote><figcaption><b>Daniela P.</b> · 5 estrelas, no Google</figcaption></figure><figure class="rv"><blockquote>Ambiente muito bonito, atendimento especial, com muito carinho e atenção. E a comida, fora de série. Destaque para o ciabata de carne de panela, para o suco de laranja com especiarias e a torta petit berries.</blockquote><figcaption><b>Rodrigo B.</b> · 5 estrelas, no Google</figcaption></figure><figure class="rv"><blockquote>Estive na Lume Cafeteria na tarde do dia 22/07 para um café com as minhas amigas e tivemos uma experiência maravilhosa. O ambiente é lindo, acolhedor e muito agradável para conversar. O grande destaque, sem dúvida, foi o atendimento: fomos recebidas com muita simpatia, atenção e carinho do início ao fim. É nítido o cuidado da equipe em fazer com que os clientes se sintam bem. Parabéns pelo excelente trabalho! Com certeza voltarei e recomendo a Lume para quem procura um ótimo café e um atendimento realmente diferenciado.</blockquote><figcaption><b>Tatiana P.</b> · 5 estrelas, no Google</figcaption></figure><figure class="rv"><blockquote>Fomos eu e minha família para um café da manhã de sábado e tivemos uma ótima experiência! ☕️❤️<br><br>O lugar está sob nova direção, e já dá para perceber o carinho e a dedicação em cada detalhe. A comida estava deliciosa! O empadão estava super cremoso e muito saboroso, e minha mãe amou a quiche de brócolis. 😋<br><br>As atendentes foram super gentis e atenciosas, deixando tudo ainda mais agradável.<br><br>Um lugar acolhedor, com comida deliciosa e que com certeza merece uma nova visita. Já queremos voltar! 🥰</blockquote><figcaption><b>Amanda S.</b> · 5 estrelas, no Google</figcaption></figure></div></section>
+<section><div class="w"><span class="k">Pedido</span><h2>Monte o seu pedido</h2>
+<form data-pedido="5547997113671" data-oi="Oi, Lume! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Pode me passar os valores?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Sanduíche" checked>Sanduíche</label><label><input type="checkbox" value="Chocolate quente">Chocolate quente</label><label><input type="checkbox" value="Tortinha de morango">Tortinha de morango</label><label><input type="checkbox" value="Cappuccino">Cappuccino</label><label><input type="checkbox" value="Bebida vermelha">Bebida vermelha</label><label><input type="checkbox" value="Doce com chantilly">Doce com chantilly</label></fieldset><label for="det" style="border:0;padding:0">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Lume! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn c" href="https://wa.me/5547997113671" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="dk"><div class="w"><span class="k">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a Lume passa na conversa do WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que dia e hora vocês abrem?</summary><p>De terça a sexta, das 9h30 às 18h30; sábado, das 9h às 18h. Segunda e domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Rua Estheria Lenzi Friedrich, Centro, Jaraguá do Sul - SC.</p></details></div></section>
+<section><div class="w"><span class="k">Horário e endereço</span><h2>Venha tomar um café</h2><ul class="hr"><li><span>Segunda</span><b>Fechado</b></li><li><span>Terça a sexta</span><b>09:30 – 18:30</b></li><li><span>Sábado</span><b>09:00 – 18:00</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><p style="margin-top:28px">Rua Estheria Lenzi Friedrich, Centro<br>Jaraguá do Sul - SC, 89251-010<br>WhatsApp (47) 99711-3671</p></div></section>
+<footer>Lume Cafeteria · Jaraguá do Sul</footer>
+<a data-btn class="btn c fixo" id="fx" href="https://wa.me/5547997113671?text=Oi%2C%20Lume%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
